@@ -96,6 +96,8 @@ STOP_NAME_TO_ES_UIC = {
     "Eindhoven Centraal":           "8400206",
     "St-Quentin":                   "8729600",
     "Verviers":                     "8844008",
+    # Not from ES: Wikidata's search doesn't know this Dutch spelling
+    "Brussel-Schuman":              "8811916",
 }
 
 WIKIDATA_SPARQL = "https://query.wikidata.org/sparql"
